@@ -30,8 +30,8 @@ La journée se déroulera entre 10h et 17h dans l'amphi du batîment S (LS2N)  d
 
 
 Orateurs invités:
-* **[Anna Niarakis]([https://scholar.google.fr/citations?user=bpOOfdMAAAAJ&hl=en])**
-* **[Sylvain Soliman]([https://scholar.google.fr/citations?hl=en&user=8WmCFEkAAAAJ])** 
+* **[Anna Niarakis](https://scholar.google.fr/citations?user=bpOOfdMAAAAJ&hl=en)**
+* **[Sylvain Soliman](https://scholar.google.fr/citations?hl=en&user=8WmCFEkAAAAJ)** 
 
 ️️🖥️ **SLIDES** are available at https://box.ec-nantes.fr/index.php/s/nNYBnpQogCtk4aq
 
